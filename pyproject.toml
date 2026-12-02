@@ -59,7 +59,7 @@ dependencies = [
 dynamic = ["version"]
 
 [project.optional-dependencies]
-# n. a.
+vcs-version = ["hatchling", "hatch-vcs"]
 
 [project.scripts]
 equities-classifier = "equities_classifier.processflow.cli:main"
@@ -269,6 +269,10 @@ FreeSimpleGUI = "FreeSimpleGUI"
 py-gics-updated = "gics"
 undetected-updated = "undetected"
 
+[tool.deptry.per_rule_ignores]
+# hatch-vcs is loaded through Hatchling's version source entry point.
+DEP002 = ["hatch-vcs"]
+
 [tool.cruft]
 skip = ["README.md", "CHANGELOG.MD", "src/", "tests/", "docs/", "notebooks/"]
 
@@ -330,8 +334,12 @@ dependencies = [
 ]
 # installer = "pip"
 
+[tool.hatch.envs.default.env-vars]
+MYPROJECT_HATCH_VCS_RUNTIME_VERSION = "1"
+
 # Hatch default test environment for "hatch test" (also used in GitHub Action)
 [tool.hatch.envs.hatch-test]
+features = ["vcs-version"]
 dependencies = [
     "pip",
     "coverage-enable-subprocess==1.0",
@@ -345,6 +353,7 @@ dependencies = [
 
 # Hatch local testing environment with test-only dependencies (do not mix up with default hatch-test environment "hatch-test" !)
 [tool.hatch.envs.test]
+features = ["vcs-version"]
 dependencies = [
     # required test dependencies
     "pip",
