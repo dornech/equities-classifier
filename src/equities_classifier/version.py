@@ -41,4 +41,4 @@ def _get_hatch_version():
 if os.environ.get("UTILS_MYSTUFF_HATCH_VCS_RUNTIME_VERSION"):
     __version__ = _get_hatch_version()
 else:
-    __version__ = version("utils-mystuff")
+    __version__ = version("equities_classifier")
