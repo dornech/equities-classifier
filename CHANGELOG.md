@@ -2,6 +2,46 @@
 
 
 
+## [v0.11.0](https://github.com/dornech/equities-classifier/releases/tag/v0.11.0)  (2026-12-23) 
+
+### Features
+
+- Support new Morningstar data model for search result response
+(['931bbe0'](https://github.com/dornech/equities-classifier/commit/931bbe0f9b1712b62dc54732b82016961f8c7d6e))
+- Switch from finance-enums to iso10383 for market reference data
+(['3fdcf53'](https://github.com/dornech/equities-classifier/commit/3fdcf53145feab346efde29c27b17a8ad1bdb3c0))
+
+### Bug fixes
+
+- Adjust release-drafter.yml and draft.yml for v8 of GitHub release-drafter
+(['b712faa'](https://github.com/dornech/equities-classifier/commit/b712faa134792d2c5e745f1f7944a1bffa61421b))
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0 - fix test_version.py
+(['3197609'](https://github.com/dornech/equities-classifier/commit/31976093474cf688d86aa3f9b07114e27b20a1c1))
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0 - fix version.py
+(['3a3cadf'](https://github.com/dornech/equities-classifier/commit/3a3cadfbc59b81b2491688b215ef6daffef5bf48))
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0
+(['eefcbb5'](https://github.com/dornech/equities-classifier/commit/eefcbb53ddcce947d605b01c3d7cef6fd99a642c))
+- Add "fetch-depth: 0" to checkout macro in GitHub Actions
+(['5e37c18'](https://github.com/dornech/equities-classifier/commit/5e37c18c63a68774abd089fc0dae53e0499a000a))
+
+### Build system
+
+- **deps**: Bump crazy-max/ghaction-github-labeler from 6.0.0 to 7.0.0
+ (['1f0d392'](https://github.com/dornech/equities-classifier/commit/1f0d3926c700c1d6e2f0960959bbefd6e5c6d2fc))
+- **deps**: Bump release-drafter/release-drafter from 7.6.0 to 7.11.0
+ (['694e230'](https://github.com/dornech/equities-classifier/commit/694e230fecdbd27a5d6585fe471bed07f77ed1d5))
+- **deps**: Fix dependabot.yml to avoid errors during execution
+ (['0cd4428'](https://github.com/dornech/equities-classifier/commit/0cd4428fa0104cba36de7248a350f3f827871973))
+
+### Chores
+
+- Further improve description and metadata
+(['7d70522'](https://github.com/dornech/equities-classifier/commit/7d7052233cb3721d2886304cb1ad2a3de1d556a9))
+- Improve description and metadata
+(['d01ead2'](https://github.com/dornech/equities-classifier/commit/d01ead234e6271529267523cada15ea77f4fa46f))
+- Disable new docsig rules SIG305, SIG306 in pyproject.toml
+(['d1f7294'](https://github.com/dornech/equities-classifier/commit/d1f7294e8a07f643d546b854b37a8dff577973b6))
+
 ## [v0.10.3](https://github.com/dornech/equities-classifier/releases/tag/v0.10.3)  (2026-09-11) 
 
 ### Bug fixes
@@ -14,6 +54,7 @@
 (['fcd9ad3'](https://github.com/dornech/equities-classifier/commit/fcd9ad3c9af008291cfd78737db6754353058fd0))
 - Improve matching
 (['ccf7e65'](https://github.com/dornech/equities-classifier/commit/ccf7e65846f03bf45f61754d5171feb08e0b6de8))
+
 
 ## [v0.10.2](https://github.com/dornech/equities-classifier/releases/tag/v0.10.2)  (2026-09-09) 
 

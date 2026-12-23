@@ -100,4 +100,22 @@ def main(
 
 if __name__ == "__main__":
 
+    identifiers = read_identifiers(r"H:\ISINs_Test.xlsx")
+    processflow = ProcessFlow(
+        morningstar=True,
+        motleyfool=True,
+        seekingalpha=True,
+        yahoo=True
+    )
+    securities = processflow.run(identifiers)
+    write_excel(
+        securities,
+        r"H:\ISINs_Test_Out.xlsx",
+        classifications=get_classification_output(
+            True,
+            True,
+        ),
+        provider_details=False,
+    )
+
     pass
