@@ -9,7 +9,7 @@
 # ruff: noqa: PLC2701, PLR1702, RUF105
 #
 # disable mypy errors
-# mypy: disable-error-code = "arg-type, assignment, no-any-return"
+# mypy: disable-error-code = "arg-type, assignment, misc, no-any-return"
 
 # fmt: off
 
@@ -21,7 +21,8 @@ from immutabledict import immutabledict
 import httpx
 from equities_classifier.clients.httpx_logger import log_request, log_response
 
-from finance_enums import exchange_records_by_market_category
+# from finance_enums import exchange_records_by_market_category
+from equities_classifier.reference_data import exchange_records_by_market_category
 from yfinance.const import _MIC_TO_YAHOO_SUFFIX
 
 from equities_classifier.enums import DataSourceID, SecurityIdentifierType

@@ -38,11 +38,12 @@ classifiers = [
 # direct dependencies of this package, installed when users `pip install equities-classifier` later.
 dependencies = [
     "FreeSimpleGUI",
-    "finance-enums",
+    # "finance-enums",
     # "gics",
     # "gics @ git+https://github.com/dornech/py-gics.git",
     "httpx",
     "immutabledict",
+    "iso10383",
     "iso3166",
     # "undetected-chromedriver",
     # "undetected @ git+https://github.com/dornech/undetected.git",

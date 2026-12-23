@@ -7,7 +7,7 @@
 # ruff: noqa: E501, N806, PLC2701, PLR0917, RUF052, RUF105
 #
 # disable mypy errors
-# mypy: disable-error-code = "operator"
+# mypy: disable-error-code = "arg-type, operator"
 
 # fmt: off
 
@@ -20,7 +20,8 @@ import httpx
 from lxml import html
 from lxml.etree import _Element
 
-from finance_enums import exchange_records_by_market_category
+# from finance_enums import exchange_records_by_market_category
+from equities_classifier.reference_data import exchange_records_by_market_category
 
 from equities_classifier.enums import DataSourceID, SecurityIdentifierType
 from equities_classifier.models import SecurityIdentifier
