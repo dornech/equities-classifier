@@ -63,6 +63,9 @@ class MorningstarClient:
     })
 
     _MORNINGSTAR_SEARCH_RESULT_MAP: immutabledict[tuple[str, ...], str | None] = immutabledict({
+
+        # mapping data August 2026
+
         ("meta", "securityID"): "security_id",
         ("meta", "performanceID"): "performance_id",
         ("meta", "companyID"): "company_id",
@@ -87,6 +90,27 @@ class MorningstarClient:
         ("fields", "name", "value"): "name",
         ("fields", "shortName", "value"): "short_name",
         ("fields", "ticker", "value"): None,
+
+        # mapping data December 2026
+
+        ("securityID",): "security_id",
+        ("performanceID",): "performance_id",
+        ("companyID",): "company_id",
+        ("exchange",): "exchange",
+        ("universe",): "universe",
+        ("ticker",): "ticker",
+
+        ("dataPoints", "exchange", "value"): None,
+        ("dataPoints", "exchange", "displayAs"): "exchange",
+
+        ("dataPoints", "exchangeCountry", "value"): "exchange_country",
+        ("dataPoints", "exchangeCountry", "displayAs"): "exchange_country_name",
+
+        ("dataPoints", "isin", "value"): "isin",
+        ("dataPoints", "name", "value"): "name",
+        ("dataPoints", "shortName", "value"): "short_name",
+        ("dataPoints", "ticker", "value"): None,
+
     })
 
     _MORNINGSTAR_PROFILE_SECTION_FIELDS_MAP_COMPLETE: immutabledict[tuple[str, ...], str | None] = immutabledict({
@@ -355,7 +379,7 @@ class MorningstarClient:
 
         for item in results:
 
-            if "fundID" in item["meta"]:
+            if "meta" in item and "fundID" in item["meta"]:
                 continue
 
             missing = (
